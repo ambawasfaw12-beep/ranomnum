@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>random umner genrator</title>
+    <style>
+        div {
+
+            height: 10em;
+            width: 20em;
+            margin: auto;
+            text-align: center;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-size: 2em;
+        }
+
+        #roll {
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-size: 2em;
+            padding: 10px 20px;
+            border: none;
+            background-color: hsl(228, 80%, 60%);
+            border-radius: 10px;
+            margin-top: 5em;
+            color: aliceblue;
+        }
+    </style>
+</head>
+
+<body>
+
+    <button id="back">back</button>
+    <div>
+        <button id="roll">ROLL</button>
+        <p id="number"></p>
+        <p id="number1"></p>
+        <p id="number2"></p>
+    </div>
+
+
+</body>
+
+<script>
+    let result
+    let result1
+    let result2
+    document.getElementById("roll").onclick = function () {
+        result = Math.floor(Math.random() * 6 + 1)
+        document.getElementById("number").textContent = result
+
+        result1 = Math.floor(Math.random() * 6 + 1)
+        document.getElementById("number1").textContent = result1
+
+        result2 = Math.floor(Math.random() * 6 + 1)
+        document.getElementById("number2").textContent = result2
+    }
+
+    document.getElementById("back").onclick =function ()
+    {
+    document.body.style.backgroundColor("")
+    }
+
+</script>
+
+</html>
